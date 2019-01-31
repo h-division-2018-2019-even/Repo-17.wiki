@@ -1,4 +1,4 @@
-**INTRODUCTION**
+# INTRODUCTION
 
 Excavation is the process or act of digging, especially when something specific is being removed from ground. Archaeologists use Excavation to find artifacts and fossils. There are many types of excavation, but they all involve digging holes on earth for one thing or the other. Mining for coal, gold and Diamond are some common examples, before any house or building is built some excavation has to be done before the foundation is laid. [1]
 
