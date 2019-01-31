@@ -30,10 +30,45 @@ Power shovel is most efficient for excavating and loading large quantities of so
 Dragline is ideally suited to handle loose bulk excavation.
 Scraper is designed for loading thin layer of soil over a large area.
 Clamshell is best used in limited area vertical excavation.
-Backhoe is convenient for scrapping and cleaning adhering overlay soil from soil.[2] 
+Backhoe is convenient for scrapping and cleaning adhering overlay soil from soil.[2]
+
+***
+
+
+# DIY PROJECTS
+
+## DOXEL AI
+Doxel is using robots and artificial intelligence (AI) to monitor jobsite progress with real-time, actionable data. The technology uses autonomous drones and rovers equipped with high-definition cameras and LiDAR to photograph and scan the construction site each day with pinpoint accuracy.The AI uses deep-learning algorithms to identify and report errors in work performed. This can be anything from the **excavation** and site work to the mechanical, electrical and plumbing systems. The AI can recognize a building component based on its shape, size and location even if only a portion of the component is visible.[5]
+
+Doxel was used on a recent project for Kaiser Permanente in San Diego and was able to help the bring construction in 11% under budget and improved labor productivity by 38%. Doxel has recently raised 4.5$ million in funding.[5]
+
+![](https://spectrum.ieee.org/image/MzAxMTA3OQ.jpeg)
+Fig 2. Doxel AI[6]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 # REFERENCES
 1. https://www.vocabulary.com/dictionary/excavation
 2. Robotic Excavation by Ahmed Hemami, Mcgill university, Canada https://www.researchgate.net/publication/221786415_Robotic_Excavation
 3. https://www.researchgate.net/profile/Ahmad_Hemami/publication/221786415/figure/fig1/AS:340762010112009@1458255402848/More-frequently-used-excavating-machines.png
 4. https://www.researchgate.net/figure/More-frequently-used-excavating-machines_fig1_221786415
+5. https://www.constructconnect.com/blog/construction-technology/robots-coming-construction-site/
+6. https://spectrum.ieee.org/image/MzAxMTA3OQ.jpeg
