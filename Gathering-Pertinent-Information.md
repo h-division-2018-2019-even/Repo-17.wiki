@@ -50,7 +50,7 @@ Fig 2. Doxel AI[6]
 
 ![](http://3.bp.blogspot.com/_YoCIFkM3GQ8/SwvvMWWck9I/AAAAAAAAFk4/ASasloiiAus/s1600/Astrobiotic-Excavators-NASA-20091123-400x300.jpg)
 
-fig 3.Astrobiotic/Carnegie Mellon[7]
+Fig 3.Astrobiotic/Carnegie Mellon[7]
 
 
 
@@ -67,7 +67,7 @@ fig 4.Pon Caterpillar 323F[8]
 
 ![](https://www.asirobots.com/wp-content/uploads/pages/mining/MiningPage_04.jpg)
 
-fig 5.Robotic excavator from asi[9]
+Fig 5.Robotic excavator from asi[9]
 
 
 
@@ -75,7 +75,7 @@ fig 5.Robotic excavator from asi[9]
 
 ![](https://s3.amazonaws.com/assets.clearpathrobotics.com/wp-content/uploads/2018/02/15152040/IMG_1543.jpg)
 
-fig 6.landmine excavator
+Fig 6.landmine excavator
 
 
 
