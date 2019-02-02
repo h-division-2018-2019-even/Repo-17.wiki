@@ -26,6 +26,6 @@ The following data is obtained from web resources, Literary Sources, customer su
 Observations from Lit. and Survey | Requirements 
 ----|----
 Based on the process of excavation | The machine must be stable and rugged.
-Many clients complain about the difficulty faced in moving the machine to the site of excavation | Machine should be portable and Lightweight.
+Many clients complain about the difficulty faced in moving the machine to the site of excavation | Machine should be Lightweight and portable.
 As the process of excavation is rigorous and time consuming | Machine should be efficient and agile.
 
