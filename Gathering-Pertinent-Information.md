@@ -262,6 +262,20 @@ Fig. 20 LED 5mm [26]
 LEDs - those blinky things. A must have for power indication, pin status, opto-electronic sensors, and fun blinky displays.This is a very basic 5mm LED with a red lens. It has a typical forward voltage of 2.0V and a rated forward current of 20mA. [26]
 
 ***
+#**Components Description**
+
+Sl No. | Components | Type Of Component | Mechanism/Principle | Links
+-------|------------|-------------------|---------------------|-----
+1  | DC Motor | Electronic | whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force | https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html
+2  | Arduino  | Elctronic  | Based on Microtroller board | https://airccse.com/ijcacs/papers/1216ijcacs03.pdf
+3  | Wires | Electronic | Conduction | https://en.wikipedia.org/wiki/Wire
+4  | Ac Adapter | Electronic | AC Adaptor converts the electric currents received by the electrical outlet into a typically lower alternating current that an electronic device can use | https://en.wikipedia.org/wiki/Adapter
+5  | Servo Motor | Electronic | Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN. | https://circuitdigest.com/article/servo-motor-basics
+6  | IR Sensors | Electronic | The basic concept of an Infrared Sensor which is used as Obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver. | https://www.electronicshub.org/ir-sensor/
+7  | Gears | Mechanical | Change in Torque | https://en.wikipedia.org/wiki/Gear
+8  | Wheels | Mechanical | Wheels reduce friction | https://www.explainthatstuff.com/howwheelswork.html
+9  | Potentiometer | Electronic | The Drop in potential is directly proportional to the length of wire |https://en.m.wikipedia.org/wiki/Potentiometer
+10 | Breadboard | Electronic | Connections are made through wires only where appropriate | https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard
 
 # COST ESTIMATION 
 
