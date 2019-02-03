@@ -112,6 +112,107 @@ The [ _Top Race Excavator_ ](https://www.youtube.com/watch?v=RWhc5pTTjXQ) is an 
 
 Fig. 9 Top Race Excavator [14]
 
+***
+# COMPONENTS AND SUB-COMPONENTS
+
+**1. Arduino Uno**
+
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/small_image/560x/54a39ccf936f55cfda55ed856d76c198/a/0/a000066_featured_4.jpg)
+Fig. 10 Arduino Uno [15]
+
+Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again.[15]
+
+Types of Arduino board 
+  - Arduino Uno (R3)
+  - Lilypad Arduino
+  - Red Bird
+  - Arduino Mega (R3)
+  - Arduino Leonardo
+
+**2. Stepper Motor**
+
+![](https://img.dxcdn.com/productimages/sku_151607_1.jpg)
+Fig. 11 Stepper Motor 28BYJ48 [16]
+
+The 28BYJ-48 is a small, cheap, 5 volt geared stepping motors. These stepping motors are apparently widely used to control things like automated blinds, A/C units and are mass produced.
+
+These little steppers can be purchased together with a small breakout board for the Arduino compatible ULN2003 stepper motor driver for less than $5. Quite a bargain, compared to the price of a geared DC motor, a DC motor controller and a wheel encoder! The low cost and small size makes the 28BYJ-48 an ideal option for small robotic applications. [16]
+
+FEATURES:
+
+Rated voltage:5V DC
+
+Number of phase:4
+
+Speed variation ratio:1/64
+
+Stride angle-5.625(degree)/64
+
+Frequency:100Hz
+
+DC Resistance:50(ohm) + or - 7%
+
+Idle in-traction frequency >600Hz
+
+Idle out-traction frequency >1000Hz
+
+In-traction torque >34.3mN.m (120Hz)
+
+Self positioning torque >34.3mN.m
+
+Friction torque:600-1200 gf.cm
+
+Pull in torque:300 gf .cm
+
+Insulated resistance >10M(ohm)
+
+Insulated electricity power: 600VAC/1mA/1s
+
+Insulation grade:A
+
+Rise in temperature <40K(120Hz)
+
+Noise <35dB(120Hz, NO LOAD,10cm)
+
+Model:28BYJ-48-5V
+
+**3. Stepper Motor Driver ULN2003**
+![](http://42bots.com/wp-content/uploads/2014/02/UNL2003-board.jpg)
+Fig 12. Stepper Motor Driver ULN2003
+
+The Mini Stepper Driver is small size and easy to use. It used ULN2003A to amplify the control signal from the Arduino. The Drive voltage can up to 15v. [17]
+
+**4. Two Channel Relay Board**
+
+![](https://potentiallabs.com/cart/image/cache/2-ch-relay-module-1-800x800.jpg)
+Fig. 12 Two Channel Relay Board [18]
+
+Relay breakout board helps to switch AC devices. It has two channels that it can switch. It is compatible with Arduino, AVR,PIC and other microcontrollers. For example the relay operates on 12V DC, hence you need to connect a 12V input to drive it.
+
+RELAY SPECIFICATIONS:-
+
+Relay terminals are accessible with screw terminals.
+The on board relay can handle current up to 10A. [19]
+
+**5. 60 or 30 RPM D.C. Motor**
+
+![](https://www.robomart.com/image/cache/catalog/RM0392/60-rpm-center-shaft-metal-gear-dc-motor-for-arduino-raspberry-pi-robotics-center-shaft-dc-gear-motors-rm0392-by-robomart-a17156-500x500.jpg)
+Fig. 13 Dc Motor
+
+An electric motor is an electrical machine that converts electrical energy into mechanical energy.Most electric motors operate through the interaction between the motors magnetic field and winding currents to generate force in the form of rotation.Electric motors can be powered by D.C current sources,such as from batteries,motor vehicles or rectifiers or by A.C sources such as from batteries ,motor vehicles or rectifiers by A.C sources such as power grid, inverters or electrical motors.An electric generator is mechanically identical to an electric motors , but operates in reverse direction ,accepting mechanical energy into electrical energy. Electrical motors produce linear or rotatory force and can be distinguished from devices such as magnetic solenoid and loud speakers that convert electricity into motion but do not generate usable mechanical force,which are respectively referred to as actuators and transducers.[20]
+
+**6.Toy Servo SG90**
+
+![](https://rukminim1.flixcart.com/image/704/704/learning-toy/4/m/v/tower-pro-micro-servo-sg-90-original-imae94k6grzmtgrb.jpeg?q=70)
+Fig. 14 Toy Servo SG90
+
+Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds
+but smaller. You can use any servo code, hardware or library to control these servos. Good for beginners who want to make stuff move without building a
+motor controller with feedback & gear box, especially since it will fit in small places. It comes with a 3 horns (arms) and hardware. [21]
+
+**7. IR Sensor**
+
+
 
 
 
@@ -158,4 +259,17 @@ Fig. 9 Top Race Excavator [14]
 
 [14]https://www.toprace.com/product/top-race-15-channel-full-functional-remote-control-excavator-construction-tractor-excavator-toy-wit
 
+[15]https://store.arduino.cc/usa/arduino-uno-rev3
+
+[16]https://42bots.com/tutorials/28byj-48-stepper-motor-with-uln2003-driver-and-arduino-uno/
+
+[17]https://www.elecrow.com/wiki/index.php?title=ULN2003_Stepper_Motor_Driver
+
+[18]https://potentiallabs.com/cart/image/cache/2-ch-relay-module-1-800x800.jpg
+
+[19]http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module
+
+[20]https://en.wikipedia.org/wiki/DC_motor
+
+[21]http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf
 
