@@ -263,6 +263,21 @@ LEDs - those blinky things. A must have for power indication, pin status, opto-e
 
 ***
 
+# COST ESTIMATION 
+
+Sl.No | Items | Price
+----|-----|---
+1 | Arduino Mega | 910
+2 | IR Sensors | 60
+3 | 60 RPM Gear DC Motor | 170
+4 | Stepper Motor |
+5 | 2CH Relay Module |
+6 | POT 10K | 8
+7 | Bread Board | 90 
+8 | LED 5mm | 20 
+9 | SG 90 Servo | 170
+10 | Jump Wire | 60
+-- | Total  |   1478/-
 
 
 
