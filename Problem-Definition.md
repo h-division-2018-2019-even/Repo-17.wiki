@@ -70,7 +70,7 @@ Serve the purpose | 1 | 1 | 1 | 1 | *** | 4
 Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly. 
 
 
-# List Of Design Constraints
+# 1.2 List Of Design Constraints
 
 1. The size of machine should not exceed 2 ft.
 2. The cost of the machine should not be more than 5000 rupees.
@@ -82,7 +82,7 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 ft while the cost of the machine should not be more than 5000 rupees and the weight of the machine should be less than 4 kg.
 
 
-# List Of Design Functions
+# 1.3 List Of Design Functions
 
 1. The mode of Operation of the machine would be
 2. The machine is expected to work for
