@@ -262,7 +262,7 @@ Fig. 20 LED 5mm [26]
 LEDs - those blinky things. A must have for power indication, pin status, opto-electronic sensors, and fun blinky displays.This is a very basic 5mm LED with a red lens. It has a typical forward voltage of 2.0V and a rated forward current of 20mA. [26]
 
 ***
-#**Components Description**
+# **Components Description**
 
 Sl No. | Components | Type Of Component | Mechanism/Principle | Links
 -------|------------|-------------------|---------------------|-----
