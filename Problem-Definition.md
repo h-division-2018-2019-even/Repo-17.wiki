@@ -10,20 +10,20 @@ Users : Skilled Workers
 
 Sl.No |QUESTIONS SUCH AS | THIS QUESTION HELPS THE USER TO IDENTIFY |
 -------|-----|------
-1 | What purpose will the machine serve ? | Objectives
-2 | How will be the machine used ? | Objectives
-3 | Who will be using the machine ? | Objectives
-4 | Will the machine be portable ? | Objectives
-5 | What would be undercarriage wheels or tracked? | Objectives
-6 | What should be the size of the machine ? | Constraints
-7 | What should be the cost of the machine ? | Constraints
-8 | On what conditions & materials the machine is expected to Perform ? | Constraints
-9 | How much of excavated load the machine is expected to lift ? | Constraints
-10 | What should be the weight of machine ? | Constraints
-11 | What will be the mode of operation in the machine ?  | Functions
-12 | How many hours of operation is to be expected from the machine? | Functions
-13 | What are the other features that the machine should have ? | Functions
-14 | Can the sample be stored? | Functions
+1 | What purpose will the machine serve ? | Objective
+2 | How will be the machine used ? | Objective
+3 | Who will be using the machine ? | Objective
+4 | Will the machine be portable ? | Objective
+5 | What would be undercarriage wheels or tracked? | Objective
+6 | What should be the size of the machine ? | Constraint
+7 | What should be the cost of the machine ? | Constraint
+8 | On what conditions & materials the machine is expected to Perform ? | Constraint
+9 | How much of excavated load the machine is expected to lift ? | Constraint
+10 | What should be the weight of machine ? | Constraint
+11 | What will be the mode of operation in the machine ?  | Function
+12 | How many hours of operation is to be expected from the machine? | Function
+13 | What are the other features that the machine should have ? | Function
+14 | Can the sample be stored? | Function
 
 The following data is obtained from web resources, Literary Sources, customer survey and basic research. This information helps us in understanding the need of the customer and the desired product.
 
