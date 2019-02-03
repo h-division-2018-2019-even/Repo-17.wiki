@@ -81,7 +81,28 @@ The robot uses the HUSKY UGV as a mobile base to hold and move a landmine excava
 
 Fig 6.landmine excavator
 
+***
 
+# Existing solutions
+
+**1. HYDRAULIC EXCAVATOR**
+
+Hydraulic excavators are entirely dependent on hydraulic systems. The hydraulic excavator’s base/undercarriage consists of a track or wheeled platform and provides transportation for the vehicle while supporting the chassis. The chassis allows the driver to control the hydraulic excavator by using levers to drive the vehicle, raising the boom up and down, and controlling the bucket. Because the chassis is built on top of the undercarriage, it is able to rotate 360 degrees. The boom and bucket are attached to the chassis, work in conjunction to move materials, but are controlled independently. [11]
+
+![](https://i.ytimg.com/vi/Cc_Klipyiv8/maxresdefault.jpg)
+Fig 7.Hydraulic Excavator [12]
+
+Watch the construction and working of a simple Hydraulic Excavator [here](https://www.youtube.com/watch?v=Cc_Klipyiv8)
+
+**2. AIR-VAC (SUCTION EXCAVATOR)**
+
+Powered by compressed air, Air-Vac effectively sucks up soils including dirt, sand, gravel, small rocks, and muck. High thru-put venturi vacuums up to 2 cubic ft/min of material with no motors or moving parts to wear out. With tank capacity of 14 cu ft (100 gallons), Air-Vac is the mobile, portable alternative to large, expensive vacuum trucks. Dual handles and heavy-duty 13” pneumatic tires provide superior maneuverability. Includes 15’ vacuum hose and 5’ vacuum wand. [13]
+
+![](http://tutex.co.uk/wp-content/uploads/2017/08/air-vac.jpg)
+
+Fig 8. Air-Vac [13]
+
+3. 
 
 
 
@@ -119,5 +140,11 @@ Fig 6.landmine excavator
 [9]https://www.asirobots.com/mining/excavator/
 
 [10]https://www.clearpathrobotics.com/demine-robotics-develops-landmine-excavating-robot-using-husky-ugv/
+
+[11]http://www.tech-faq.com/what-is-a-hydraulic-excavator.html
+
+[12]https://i.ytimg.com/vi/Cc_Klipyiv8/maxresdefault.jpg
+
+[13]http://tutex.co.uk/product/air-vac/
 
 
