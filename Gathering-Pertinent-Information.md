@@ -102,7 +102,16 @@ Powered by compressed air, Air-Vac effectively sucks up soils including dirt, sa
 
 Fig 8. Air-Vac [13]
 
-3. 
+**3. BATTERY POWERED MINI EXCAVATOR** 
+
+This type of excavator comes equipped with all the features of a real construction vehicle. This excavator features a metal shovel for realistic transporting of materials including sand and dirt. The shovel comes with three high powered motors attached to the digging arm and includes a 680° rotating cab for realistic maneuvering. Easily move the remote controlled excavator backwards, frontwards and side to side just like the real construction vehicle.
+
+The [ _Top Race Excavator_ ](https://www.youtube.com/watch?v=RWhc5pTTjXQ) is an example of this type of machine it runs on a 2.4 Ghz transmitter and a 400 mah battery pack. [14]
+
+![](https://www.toprace.com/prodimage/ProductImage/800/d156dd87-a1f7-4063-94c7-2da1f4fb71b6.jpg)
+
+Fig. 9 Top Race Excavator [14]
+
 
 
 
@@ -146,5 +155,7 @@ Fig 8. Air-Vac [13]
 [12]https://i.ytimg.com/vi/Cc_Klipyiv8/maxresdefault.jpg
 
 [13]http://tutex.co.uk/product/air-vac/
+
+[14]https://www.toprace.com/product/top-race-15-channel-full-functional-remote-control-excavator-construction-tractor-excavator-toy-wit
 
 
