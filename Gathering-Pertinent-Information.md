@@ -79,7 +79,7 @@ The robot uses the HUSKY UGV as a mobile base to hold and move a landmine excava
 
 ![](https://s3.amazonaws.com/assets.clearpathrobotics.com/wp-content/uploads/2018/02/15152040/IMG_1543.jpg)
 
-Fig 6.landmine excavator
+Fig 6. landmine Excavator
 
 ***
 
@@ -115,12 +115,13 @@ Fig. 9 Top Race Excavator [14]
 ***
 # COMPONENTS AND SUB-COMPONENTS
 
-**1. Arduino Uno**
+**1. Arduino Mega**
 
-![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/small_image/560x/54a39ccf936f55cfda55ed856d76c198/a/0/a000066_featured_4.jpg)
-Fig. 10 Arduino Uno [15]
+![](https://www.arduino.cc/en/uploads/Main/ArduinoMegaADK.jpg)
 
-Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again.[15]
+Fig. 10 Arduino Mega [15]
+
+The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. [15]
 
 Types of Arduino board 
   - Arduino Uno (R3)
@@ -129,9 +130,10 @@ Types of Arduino board
   - Arduino Mega (R3)
   - Arduino Leonardo
 
-**2. Stepper Motor**
+**2. Stepper Motor 28BYJ48**
 
 ![](https://img.dxcdn.com/productimages/sku_151607_1.jpg)
+
 Fig. 11 Stepper Motor 28BYJ48 [16]
 
 The 28BYJ-48 is a small, cheap, 5 volt geared stepping motors. These stepping motors are apparently widely used to control things like automated blinds, A/C units and are mass produced.
@@ -177,7 +179,9 @@ Noise <35dB(120Hz, NO LOAD,10cm)
 Model:28BYJ-48-5V
 
 **3. Stepper Motor Driver ULN2003**
+
 ![](http://42bots.com/wp-content/uploads/2014/02/UNL2003-board.jpg)
+
 Fig 12. Stepper Motor Driver ULN2003
 
 The Mini Stepper Driver is small size and easy to use. It used ULN2003A to amplify the control signal from the Arduino. The Drive voltage can up to 15v. [17]
@@ -185,7 +189,8 @@ The Mini Stepper Driver is small size and easy to use. It used ULN2003A to ampli
 **4. Two Channel Relay Board**
 
 ![](https://potentiallabs.com/cart/image/cache/2-ch-relay-module-1-800x800.jpg)
-Fig. 12 Two Channel Relay Board [18]
+
+Fig. 13 Two Channel Relay Board [18]
 
 Relay breakout board helps to switch AC devices. It has two channels that it can switch. It is compatible with Arduino, AVR,PIC and other microcontrollers. For example the relay operates on 12V DC, hence you need to connect a 12V input to drive it.
 
@@ -197,14 +202,16 @@ The on board relay can handle current up to 10A. [19]
 **5. 60 or 30 RPM D.C. Motor**
 
 ![](https://www.robomart.com/image/cache/catalog/RM0392/60-rpm-center-shaft-metal-gear-dc-motor-for-arduino-raspberry-pi-robotics-center-shaft-dc-gear-motors-rm0392-by-robomart-a17156-500x500.jpg)
-Fig. 13 Dc Motor
+
+Fig. 14 Dc Motor
 
 An electric motor is an electrical machine that converts electrical energy into mechanical energy.Most electric motors operate through the interaction between the motors magnetic field and winding currents to generate force in the form of rotation.Electric motors can be powered by D.C current sources,such as from batteries,motor vehicles or rectifiers or by A.C sources such as from batteries ,motor vehicles or rectifiers by A.C sources such as power grid, inverters or electrical motors.An electric generator is mechanically identical to an electric motors , but operates in reverse direction ,accepting mechanical energy into electrical energy. Electrical motors produce linear or rotatory force and can be distinguished from devices such as magnetic solenoid and loud speakers that convert electricity into motion but do not generate usable mechanical force,which are respectively referred to as actuators and transducers.[20]
 
 **6.Toy Servo SG90**
 
 ![](https://rukminim1.flixcart.com/image/704/704/learning-toy/4/m/v/tower-pro-micro-servo-sg-90-original-imae94k6grzmtgrb.jpeg?q=70)
-Fig. 14 Toy Servo SG90
+
+Fig. 15 Toy Servo SG90 [21]
 
 Tiny and lightweight with high output power. Servo can rotate approximately 180 degrees (90 in each direction), and works just like the standard kinds
 but smaller. You can use any servo code, hardware or library to control these servos. Good for beginners who want to make stuff move without building a
@@ -212,9 +219,49 @@ motor controller with feedback & gear box, especially since it will fit in small
 
 **7. IR Sensor**
 
+![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg)
 
+Fig. 16 IR Sensor [22]
 
+An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor. Usually in the infrared spectrum, all the objects radiate some form of thermal radiations. These types of radiations are  invisible to our eyes, that can be detected by an infrared sensor.The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received. [22]
 
+**8. BreadBoard 440 pts**
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/300px-400_points_breadboard.jpg)
+
+Fig 17. Breadboard[23]
+
+A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread.In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
+
+Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also popular with students and in technological education. Older breadboard types did not have this property. A stripboard (Veroboard) and similar prototyping printed circuit boards, which are used to build semi-permanent soldered prototypes or one-offs, cannot easily be reused.[23]
+
+**9. Jump Wire**
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/A_few_Jumper_Wires.jpg/330px-A_few_Jumper_Wires.jpg)
+
+Fig 18. Jump Wire [24]
+
+A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.[24]
+
+**10. Pot 10K**
+
+![](https://cdn.sparkfun.com//assets/parts/4/0/4/9/09939-01.jpg) 
+
+Fig 19. Jump Wire[25]
+
+An adjustable potentiometer can open up many interesting user interfaces. Turn the pot and the resistance changes. Connect VCC to an outer pin, GND to the other, and the center pin will have a voltage that varies from 0 to VCC depending on the rotation of the pot. Hook the center pin to an ADC on a microcontroller and get a variable input from the user.
+
+This pot has a ¼" mounting diameter and has a 10K linear taper. Check the datasheet for dimensional drawings.[25]
+
+**11. LED 5mm**
+
+![](https://cdn.sparkfun.com//assets/parts/3/3/8/0/09590-01.jpg)
+
+Fig. 20 LED 5mm [26]
+
+LEDs - those blinky things. A must have for power indication, pin status, opto-electronic sensors, and fun blinky displays.This is a very basic 5mm LED with a red lens. It has a typical forward voltage of 2.0V and a rated forward current of 20mA. [26]
+
+***
 
 
 
@@ -259,7 +306,7 @@ motor controller with feedback & gear box, especially since it will fit in small
 
 [14]https://www.toprace.com/product/top-race-15-channel-full-functional-remote-control-excavator-construction-tractor-excavator-toy-wit
 
-[15]https://store.arduino.cc/usa/arduino-uno-rev3
+[15]https://www.arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK
 
 [16]https://42bots.com/tutorials/28byj-48-stepper-motor-with-uln2003-driver-and-arduino-uno/
 
@@ -272,4 +319,15 @@ motor controller with feedback & gear box, especially since it will fit in small
 [20]https://en.wikipedia.org/wiki/DC_motor
 
 [21]http://www.ee.ic.ac.uk/pcheung/teaching/DE1_EE/stores/sg90_datasheet.pdf
+
+[22]https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+
+[23]https://en.wikipedia.org/wiki/Breadboard
+
+[24]https://en.wikipedia.org/wiki/Jump_wire
+
+[25]https://www.sparkfun.com/products/9939
+
+[26]https://www.sparkfun.com/products/9590
+
 
