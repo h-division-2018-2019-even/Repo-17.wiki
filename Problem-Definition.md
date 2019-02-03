@@ -34,7 +34,38 @@ As the process of excavation is rigorous and time consuming | Machine should be 
 
 ## 1.1 List of Design Objectives
 a) The machine should serve the purpose of excavation.
+
 b) It can be used as an equipment to dig, lift and move material around.
+
 c) The machine should be portable.
+
 d) It should be user friendly.
-e) Undercarriage should be wheeled
+
+e) IT should be affordable.
+
+f) It can store the sample.
+
+# Prioritizing The Identified Design Objectives
+## Pair-wise Comparison Chart
+
+Goals | Portable | User-Friendly | Affordable | Storage | Serve the purpose | Score
+---|---|---|---|---|---|---
+Portable | *** | 1 | 1 | 1 | 0 | 3
+User-Friendly | 0 | *** | 0 | 0 | 0 | 0
+Affordable | 0 | 1 | *** | 0 | 0 | 1
+Storage | 0 | 1 | 1 | *** | 0 | 2
+Serve the purpose | 1 | 1 | 1 | 1 | *** | 4
+
+
+## Ranking Of Goals
+
+1. Serve The Purpose
+2. Portable
+3. Storage
+4. Affordable
+5. User-Friendly
+
+# Problem Definition Version 1.1
+
+
+
