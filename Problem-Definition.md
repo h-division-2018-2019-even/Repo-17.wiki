@@ -28,6 +28,7 @@ Sl.No |QUESTIONS SUCH AS | THIS QUESTION HELPS THE USER TO IDENTIFY |
 13 | What are the other features that the machine should have ? | Function
 14 | Can the sample be stored? | Function
 15 | Will the machine sense obstacle ? | Function
+16 | Will the machine indicate if its powered ON or OFF ? | Function
 
 
 ***
