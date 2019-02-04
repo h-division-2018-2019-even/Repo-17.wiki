@@ -90,7 +90,7 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 
 ## Problem Definition Version 1.2
 
-Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 ft while the cost of the machine should not be more than 5000 rupees and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.
+Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 Ft and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.
 
 
 ***
@@ -107,7 +107,7 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 
 ## Problem Definition Version 1.3
 
-Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 ft while the cost of the machine should not be more than 5000 rupees and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be remote controlled,it indicates when in working condition.It is expected to work for around 2 hrs and it is designed to sense obstacles and either store some amount of excavated sample or dump the the whole load. 
+Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 Ft   and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be wireless,it indicates when in working condition.It is expected to work for around 3 hrs and it is designed to sense obstacles and either store some amount of excavated sample or dump the the whole load. 
 
 
 ***
