@@ -99,11 +99,13 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 
 1. The mode of Operation of the machine would be remote controlled.
 2. The machine is expected to work for around 2 hrs.
-3. The machine is expected to store the sample.
+3. The machine is expected to dump the load at a desired location.
+4. The machine is expected to store the sample.(if needed)
+5. 
 
 ## Problem Definition Version 1.3
 
-Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 ft while the cost of the machine should not be more than 5000 rupees and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be remote controlled and it is expected to work for around 2 hrs and it is designed to store some amount of sample.
+Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 ft while the cost of the machine should not be more than 5000 rupees and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be remote controlled and it is expected to work for around 2 hrs and it is designed to either store some amount of sample or dump the the whole load. 
 
 
 ***
