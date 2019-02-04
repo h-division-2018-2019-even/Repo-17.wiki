@@ -84,9 +84,8 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 # 1.2 List Of Design Constraints
 
 1. The size of machine should not exceed 2 ft.
-2. The cost of the machine should not be more than 5000 rupees.
-3. The weight of the machine should be less than 4 Kg.
-4. The machine is expected to lift around 300 grams of sample.
+2. The weight of the machine should be less than 4 Kg.
+3. The machine is expected to lift around 300 grams of sample.
  
 
 ## Problem Definition Version 1.2
@@ -99,8 +98,8 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 
 # 1.3 List Of Design Functions
 
-1. The mode of Operation of the machine would be remote controlled.
-2. The machine is expected to work for around 2 hrs.
+1. The mode of Operation of the machine would be wireless.
+2. The machine is expected to work for around 3 hrs.
 3. The machine is expected to dump the load at a desired location.
 4. The machine is expected to store the sample.(if needed)
 5. The machine should sense obstacles in front of it using IR sensors
