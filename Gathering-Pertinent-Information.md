@@ -247,7 +247,7 @@ A jump wire (also known as jumper wire, or jumper) is an electrical wire, or gro
 
 ![](https://cdn.sparkfun.com//assets/parts/4/0/4/9/09939-01.jpg) 
 
-Fig 19. Jump Wire[25]
+Fig 19. Pot 10K[25]
 
 An adjustable potentiometer can open up many interesting user interfaces. Turn the pot and the resistance changes. Connect VCC to an outer pin, GND to the other, and the center pin will have a voltage that varies from 0 to VCC depending on the rotation of the pot. Hook the center pin to an ADC on a microcontroller and get a variable input from the user.
 
