@@ -27,6 +27,7 @@ Sl.No |QUESTIONS SUCH AS | THIS QUESTION HELPS THE USER TO IDENTIFY |
 12 | How many hours of operation is to be expected from the machine? | Function
 13 | What are the other features that the machine should have ? | Function
 14 | Can the sample be stored? | Function
+15 | Will the machine sense obstacle ? | Function
 
 
 ***
