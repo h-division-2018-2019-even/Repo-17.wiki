@@ -48,8 +48,7 @@ As the process of excavation is rigorous and time consuming | Machine should be 
 2. It can be used as an equipment to dig, lift and move material around.
 3. The machine should be portable.
 4. It should be user friendly.
-5. It should be affordable.
-6. It can store some amount of the sample.
+5. It can store some amount of the sample.
 
 # Prioritising The Identified Design Objectives
 
@@ -76,7 +75,7 @@ Serve the purpose | 1 | 1 | 1 | 1 | *** | 4
 
 ## Problem Definition Version 1.1
 
-Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly. 
+Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be User-Friendly. 
 
 
 ***
@@ -90,7 +89,7 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 
 ## Problem Definition Version 1.2
 
-Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 Ft and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.
+Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be User-Friendly .Considering that the machine size should not exceed 2 Ft and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.
 
 
 ***
@@ -102,12 +101,13 @@ Design an excavation bot which will serve the purpose of excavation that can be 
 2. The machine is expected to work for around 3 hrs.
 3. The machine is expected to dump the load at a desired location.
 4. The machine is expected to store the sample.(if needed)
-5. The machine should sense obstacles in front of it using IR sensors
-6. The machine should indicate (using LED's) if its powered on or off
+5. The machine should sense obstacles in front of it.
+6. The machine should indicate 
+ if its powered on or off
 
 ## Problem Definition Version 1.3
 
-Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be affordable and User-Friendly .Considering that the machine size should not exceed 2 Ft   and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be wireless,it indicates when in working condition.It is expected to work for around 3 hrs and it is designed to sense obstacles and either store some amount of excavated sample or dump the the whole load. 
+Design an excavation bot which will serve the purpose of excavation that can be used as an equipment to dig, lift and move material around, which should be portable and should store some amount of sample. The machine should be User-Friendly .Considering that the machine size should not exceed 2 Ft   and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be wireless,it indicates when in working condition.It is expected to work for around 3 hrs and it is designed to sense obstacles and either store some amount of excavated sample or dump the the whole load. 
 
 
 ***
