@@ -46,7 +46,7 @@ As the process of excavation is rigorous and time consuming | Machine should be 
 1. The machine should serve the purpose of excavation.
 3. The machine should be portable.
 4. It should be user friendly.
-5. It should be able store some amount of the sample.
+5. It should be able store 2 samples.
 
 # Prioritizing The Identified Design Objectives
 
@@ -71,7 +71,7 @@ Serve the purpose | 1 | 1 | 1 | **** | 3
 
 ## Problem Definition Version 1.1
 
-Design an excavation bot which will serve the purpose of excavation i.e. which can be used as an equipment to dig, lift and move material around, it should be portable and should store some amount of sample. The machine should be User-Friendly. 
+Design an excavation bot which will serve the purpose of excavation i.e. which can be used as an equipment to dig, lift and move material around, it should be portable and should store atleast two samples. The machine should be User-Friendly. 
 
 
 ***
@@ -96,7 +96,7 @@ Design an excavation bot which will serve the purpose of excavation i.e. which c
 # 1.3 List Of Design Functions
 
 1. The mode of Operation of the machine would be wireless.
-2. The machine is expected to work continuously for around 3 hrs.
+2. The machine is expected to work continuously for 3 hrs.
 3. The machine is expected to dump the load at a desired location.
 4. The machine is expected to store the sample.(if needed)
 5. The machine should sense obstacles in front of it.
