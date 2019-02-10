@@ -4,8 +4,11 @@ Design an excavation bot which will serve the purpose of excavation i.e which ca
 
 # **Use Case Diagram**
 
-![User_case](https://user-images.githubusercontent.com/46971672/52533397-543af500-2d59-11e9-9f99-6207de037144.jpg)
+![Usercase](https://user-images.githubusercontent.com/46971672/52533397-543af500-2d59-11e9-9f99-6207de037144.jpg)
 
+# **Black Box Representation**
+
+![Blackbox](https://user-images.githubusercontent.com/46971672/52537267-cb3cb180-2d8a-11e9-8ec0-d2068a9f2eb9.jpg)
 
 # CONCEPTUAL DESIGN
 
