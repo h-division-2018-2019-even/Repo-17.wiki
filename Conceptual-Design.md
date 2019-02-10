@@ -11,7 +11,7 @@ Design an excavation bot which will serve the purpose of excavation i.e which ca
 
 ### CONCEPT 1
 
-![](![img_20190210_184220](https://user-images.githubusercontent.com/46968948/52534711-e7c8f180-2d6a-11e9-8bc0-c916cac83144.jpg))
+![User_case](https://user-images.githubusercontent.com/46968948/52534711-e7c8f180-2d6a-11e9-8bc0-c916cac83144.jpg))
 
 
 ### CONCEPT 2
