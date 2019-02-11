@@ -12,7 +12,7 @@ Design an excavation bot which will serve the purpose of excavation i.e which ca
 
 # **Functional Tree**
 
-![functiontree](https://user-images.githubusercontent.com/46971672/52537542-f543a300-2d8d-11e9-890e-6f7885b1bae8.PNG)
+![functiontree1](https://user-images.githubusercontent.com/46971672/52547013-1b972c00-2dea-11e9-8753-c4314911add2.PNG)
 
 # CONCEPTUAL DESIGN
   
