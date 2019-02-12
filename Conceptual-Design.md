@@ -48,6 +48,16 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 |   | Indicates presence of obstacle in front of it |
 |Moves the bot accordingly | Stops indication|
 
+# **Morphological Chart**
+
+| Functions  | Mean 1  | Mean 2  | Mean 3 | Mean 4 |
+|---|---|---|---|---|
+|Power Supply | Battery <br> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Batteries.jpg/250px-Batteries.jpg" width="180" height="140" />  | Solar cell <br> <img src="https://www.premier1supplies.com/media/11365.jpg" width="180" height="140" />  | AC Adapter <br> <img src="https://images-na.ssl-images-amazon.com/images/I/61PE0FcaC4L._SX425_.jpg" width="140" height="140" />  |   |
+| Data Input |Controller <br> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXLKT7HEqcQ3xPJLsQqHMiXFt5h5AvqTpH4GGaXs0odk47H3mQ" width="180" height="140" />   | Voice <br> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5BZ7SR2atwGfnPij6y_agO335jPmqG5mbJr3DzEfd24HdIYQ" width="180" height="140" />  | joystick <br> <img src="https://images-na.ssl-images-amazon.com/images/I/41oMu00v4YL._SX355_.jpg" width="180" height="140" />  | Gesture <br> <img src="https://cdn-images-1.medium.com/max/1600/1*qaJSvemuUWbEdsld6DVO6Q.jpeg" width="180" height="140" />  |
+| Movement of Wheels |   |   |   |   |
+| Movement of Arm  |   |   |   |   |
+| Indication |   |   |   |   |
+| Sense Obstacle  |   |   |   |   |
 
 
 # CONCEPTUAL DESIGN
