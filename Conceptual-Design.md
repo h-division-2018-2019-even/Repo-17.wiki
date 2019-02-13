@@ -65,20 +65,27 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 | Sense Obstacle  | IR sensor <br> <img src="https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg" width="180" height="140" /> | Ultrasonic Sensor <br> <img src="https://5.imimg.com/data5/AN/CW/MY-22955615/ultrasonic-sensor-module-hc-sr04-500x500.jpg" width="180" height="140" />   | PIR Sensor <br> <img src="https://images-na.ssl-images-amazon.com/images/I/41GQjQkHUSL._SX342_.jpg" width="180" height="140" /> | sound Sensor <br> <img src="https://www.makerlab-electronics.com/my_uploads/2017/03/sound-sensor-module-digital-1.jpg" width="180" height="140" />  |
 
 
-# CONCEPTUAL DESIGN
+# CONCEPTUAL DESIGNS
 
-![Usercase](https://user-images.githubusercontent.com/46968948/52718457-86528e00-2fc9-11e9-9923-251e30a6e374.jpg))
+**Design 1**
 
+![Usercase](https://user-images.githubusercontent.com/46968948/52718457-86528e00-2fc9-11e9-9923-251e30a6e374.jpg)
 
-![Usercase](https://user-images.githubusercontent.com/46968948/52718466-8e123280-2fc9-11e9-8983-283675cef8ea.jpg))
+**Design 2**
 
+![Usercase](https://user-images.githubusercontent.com/46968948/52718466-8e123280-2fc9-11e9-8983-283675cef8ea.jpg)
 
-![Usercase](https://user-images.githubusercontent.com/46968948/52719911-961fa180-2fcc-11e9-824b-f2cb4d978d55.jpg))
+**Design 3**
 
-![Usercase](https://user-images.githubusercontent.com/46968948/52718471-910d2300-2fc9-11e9-9f54-b390ad5a5b8d.jpg))
+![Usercase](https://user-images.githubusercontent.com/46968948/52719911-961fa180-2fcc-11e9-824b-f2cb4d978d55.jpg)
 
+*Design 4**
 
-![Usercase](https://user-images.githubusercontent.com/46968948/52719298-6328de00-2fcb-11e9-8229-16ff1628b807.jpg))
+![Usercase](https://user-images.githubusercontent.com/46968948/52718471-910d2300-2fc9-11e9-9f54-b390ad5a5b8d.jpg)
+
+**Design 5**
+
+![Usercase](https://user-images.githubusercontent.com/46968948/52719298-6328de00-2fcb-11e9-8229-16ff1628b807.jpg)
 
 
   
