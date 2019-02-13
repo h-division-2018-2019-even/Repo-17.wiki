@@ -50,7 +50,7 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 
 # **Glass Box**
 
-<img src="https://user-images.githubusercontent.com/46971672/52731918-ed317080-2fe4-11e9-8b2d-b8e38dad41af.PNG" width="1166" height="742" />
+<img src="https://user-images.githubusercontent.com/46971672/52731918-ed317080-2fe4-11e9-8b2d-b8e38dad41af.PNG" width="742" height="1166" />
 
 # **Morphological Chart**
 
