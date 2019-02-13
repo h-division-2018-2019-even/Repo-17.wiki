@@ -48,6 +48,10 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 |   | Indicates presence of obstacle in front of it |
 |Moves the bot accordingly | Stops indication|
 
+# **Glass Box**
+
+![glass box](https://user-images.githubusercontent.com/46971672/52731918-ed317080-2fe4-11e9-8b2d-b8e38dad41af.PNG)
+
 # **Morphological Chart**
 
 | Functions  | Mean 1  | Mean 2  | Mean 3 | Mean 4 |
