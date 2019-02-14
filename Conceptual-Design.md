@@ -79,7 +79,7 @@ src="https://www.makerlab-electronics.com/my_uploads/2017/03/sound-sensor-module
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52719911-961fa180-2fcc-11e9-824b-f2cb4d978d55.jpg)
 
-*Design 4**
+**Design 4**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52718471-910d2300-2fc9-11e9-9f54-b390ad5a5b8d.jpg)
 
