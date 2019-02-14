@@ -101,7 +101,7 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 ![Usercase](https://user-images.githubusercontent.com/46968948/52718471-910d2300-2fc9-11e9-9f54-b390ad5a5b8d.jpg)
 
 * Motion through conveyer wheels
-* Uses Arm and Bucket
+* Rotating Base Arm and Bucket
 * Uses IR sensors
 * Uses Linkage Mechanism
 * LCD indication
