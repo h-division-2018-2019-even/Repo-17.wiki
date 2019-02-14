@@ -94,7 +94,7 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 * Uses Blades and Suction 
 * Uses Ultrasonic sensors
 * No arms used
-* LED indication 
+* LCD indication 
 
 **Design 4**
 
@@ -104,7 +104,7 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 * Rotating Base Arm and Bucket
 * Uses IR sensors
 * Uses Linkage Mechanism
-* LCD indication
+* LED indication
 
 
 **Design 5**
