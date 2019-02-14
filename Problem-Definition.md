@@ -100,7 +100,7 @@ Design an excavation bot which will serve the purpose of excavation i.e. which c
 3. The machine is expected to dump the load at a desired location.
 4. The machine is expected to store the sample.(if needed)
 5. The machine should sense obstacles in front of it.
-6. The machine should indicate if its powered on or off
+6. The machine should indicate if its powered on or off.
 
 ## Problem Definition Version 1.3
 
