@@ -71,21 +71,52 @@ src="https://www.makerlab-electronics.com/my_uploads/2017/03/sound-sensor-module
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52718457-86528e00-2fc9-11e9-9923-251e30a6e374.jpg)
 
+* Motion through wheels
+* Uses Arm and Bucket
+* IR Sensors are used for obstacle detection
+* LED indication
+* Hydraulic mechanism in arms
+
 **Design 2**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52718466-8e123280-2fc9-11e9-8983-283675cef8ea.jpg)
+
+* Motion through conveyer wheels
+* Uses bucket wheel
+* PIR sensor
+* Beep alert
+* Arms are moved using linkage mechanism
 
 **Design 3**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52719911-961fa180-2fcc-11e9-824b-f2cb4d978d55.jpg)
 
+* Motion through conveyer wheels 
+* Uses Blades and Suction 
+* Uses Ultrasonic sensors
+* No arms used
+* LED indication 
+
 **Design 4**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52718471-910d2300-2fc9-11e9-9f54-b390ad5a5b8d.jpg)
 
+* Motion through conveyer wheels
+* Uses Arm and Bucket
+* Uses IR sensors
+* Uses Linkage Mechanism
+* LCD indication
+
+
 **Design 5**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52719298-6328de00-2fcb-11e9-8229-16ff1628b807.jpg)
+
+* Uses Wheels
+* Uses Earth Auger
+* Uses IR Sensor
+* LED indication
+
 
 
   
