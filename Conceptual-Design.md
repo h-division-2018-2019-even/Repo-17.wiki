@@ -6,7 +6,8 @@ Design an excavation bot which will serve the purpose of excavation i.e which ca
 
 # **Black Box Representation**
 
-![Blackbox](https://user-images.githubusercontent.com/46971672/52537267-cb3cb180-2d8a-11e9-8ec0-d2068a9f2eb9.jpg)
+![img_20190210_231807-1](https://user-images.githubusercontent.com/46971672/52779463-37aaff80-306e-11e9-8312-8f90cd3fe4b1.jpg)
+
 
 # **Functional Tree**
 
