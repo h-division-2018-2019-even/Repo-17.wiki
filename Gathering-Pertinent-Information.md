@@ -24,7 +24,7 @@ There are five types of excavation machines.
 
 ![](https://www.researchgate.net/profile/Ahmad_Hemami/publication/221786415/figure/fig1/AS:340762010112009@1458255402848/More-frequently-used-excavating-machines.png)
  
-  Fig.1 frequently used excavation machines[3]
+  Fig.1 frequently used excavation machines[3].
 
 Power shovel is most efficient for excavating and loading large quantities of soil.
 Dragline is ideally suited to handle loose bulk excavation.
@@ -138,7 +138,7 @@ Fig. 11 Stepper Motor 28BYJ48 [16]
 
 The 28BYJ-48 is a small, cheap, 5 volt geared stepping motors. These stepping motors are apparently widely used to control things like automated blinds, A/C units and are mass produced.
 
-These little steppers can be purchased together with a small breakout board for the Arduino compatible ULN2003 stepper motor driver for less than $5. Quite a bargain, compared to the price of a geared DC motor, a DC motor controller and a wheel encoder! The low cost and small size makes the 28BYJ-48 an ideal option for small robotic applications. [16]
+These little steppers can be purchased together with a small breakout board for the Arduino compatible ULN2003 stepper motor driver for less than $5. Quite a bargain, compared to the price of a geared DC motor, a DC motor controller and a wheel encoder! The low cost and small size makes the 28BYJ-48 an ideal option for small robotic applications.[16]
 
 FEATURES:
 
