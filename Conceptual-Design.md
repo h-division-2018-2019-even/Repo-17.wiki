@@ -67,21 +67,12 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52873356-cace5d00-3174-11e9-8b1a-fa8f844cab91.jpg))
 
-**Design 2**
 
-![Usercase](https://user-images.githubusercontent.com/46968948/52718466-8e123280-2fc9-11e9-8983-283675cef8ea.jpg)
-
-* Motion through conveyer wheels
-* Uses bucket wheel
-* PIR sensor
-* Beep alert
-* Arms are moved using linkage mechanism
-
-**Design 3**
+**Design 2** 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52873349-c99d3000-3174-11e9-8515-685d27ba288e.jpg))
 
 
-**Design 4**
+**Design 3**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52718471-910d2300-2fc9-11e9-9f54-b390ad5a5b8d.jpg)
 
@@ -92,7 +83,7 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 * LED indication
 
 
-**Design 5**
+**Design 4**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52719298-6328de00-2fcb-11e9-8229-16ff1628b807.jpg)
 
