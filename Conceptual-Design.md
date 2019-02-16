@@ -65,12 +65,11 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 
 **Design 1**
 
-![Usercase](https://user-images.githubusercontent.com/46968948/52873356-cace5d00-3174-11e9-8b1a-fa8f844cab91.jpg))
+![Usercase](https://user-images.githubusercontent.com/46968948/52873356-cace5d00-3174-11e9-8b1a-fa8f844cab91.jpg)
 
 
 **Design 2** 
-![Usercase](https://user-images.githubusercontent.com/46968948/52873349-c99d3000-3174-11e9-8515-685d27ba288e.jpg))
-
+![Usercase](https://user-images.githubusercontent.com/46968948/52903460-c58c1380-3243-11e9-8983-aa76cd1685f0.jpg)
 
 **Design 3**
 
