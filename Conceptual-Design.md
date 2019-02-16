@@ -67,9 +67,20 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52873356-cace5d00-3174-11e9-8b1a-fa8f844cab91.jpg)
 
+* Motion through wheels
+* uses normal bucket
+* uses IR sensors for obstacle detection
+* LED Indication
+
 
 **Design 2** 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52903460-c58c1380-3243-11e9-8983-aa76cd1685f0.jpg)
+
+* Motion through conveyor wheels
+* Uses bucket wheels
+* For storing of the sample the wheel should be rotated in the opposite direction
+* Uses IR Sensors for obstacle detection
+* LED Indication
 
 **Design 3**
 
