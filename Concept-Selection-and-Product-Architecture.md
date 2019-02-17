@@ -60,4 +60,23 @@ _**The Selected Design is Design 1**_
 |   | Storage  | -5  |  It's difficult to store and storage space is less |
 |   | Portable | 4 | Takes up less space |
 
+# **Selected Design**
+
+![Usercase](https://user-images.githubusercontent.com/46968948/52910726-d67b6a00-32c1-11e9-8952-a16ae3fbff98.jpg)
+
+# **Clustering of Functions into Sub-Systems**
+
+![systems](https://user-images.githubusercontent.com/46971672/52912522-780db600-32d8-11e9-8de8-fa4e193d8768.PNG)
+
+## **Subsystems Identified**
+
+* Power unit
+* Excavation and Storage Unit
+* Obstacle Sensing Unit
+
+## **Interaction between Subsystems**
+
+
+
+
 
