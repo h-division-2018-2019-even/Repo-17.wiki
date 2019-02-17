@@ -64,17 +64,18 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 # CONCEPTUAL DESIGNS
 
 **Design 1**
-
-![Usercase](https://user-images.githubusercontent.com/46968948/52873356-cace5d00-3174-11e9-8b1a-fa8f844cab91.jpg)
+![Usercase](https://user-images.githubusercontent.com/46968948/52910726-d67b6a00-32c1-11e9-8952-a16ae3fbff98.jpg)
 
 * Motion through wheels
 * uses normal bucket
 * uses IR sensors for obstacle detection
 * LED Indication
+* Uses linkage mechanism
+
 
 
 **Design 2** 
-![Usercase](https://user-images.githubusercontent.com/46968948/52903460-c58c1380-3243-11e9-8983-aa76cd1685f0.jpg)
+![Usercase](https://user-images.githubusercontent.com/46968948/52910727-d7ac9700-32c1-11e9-8838-fbd6c77168c4.jpg)
 
 * Motion through conveyor wheels
 * Uses bucket wheels
