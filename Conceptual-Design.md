@@ -81,6 +81,7 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 * For storing of the sample the wheel should be rotated in the opposite direction
 * Uses IR Sensors for obstacle detection
 * LED Indication
+* Engine can be rotated
 
 **Design 3**
 
