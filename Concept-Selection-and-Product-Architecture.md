@@ -29,12 +29,6 @@ SL.NO| Objectives | Weightage |
 | - Score |   |  9 | 9 | 0  |  29 |
 | Total  |   |  23 | 13 |  0 | -25 |
 
-
-_**The Selected Design is Design 1**_
-
-
-***
-
 # **Justification**
 
 | Design No  | Objective  | Score given  |  Justification |
@@ -60,6 +54,11 @@ _**The Selected Design is Design 1**_
 |   | Storage  | -5  |  It's difficult to store and storage space is less |
 |   | Portable | 4 | Takes up less space |
 
+_**The Selected Design is Design 1**_
+
+***
+
+
 # **Selected Design**
 
 ![Usercase](https://user-images.githubusercontent.com/46968948/52910726-d67b6a00-32c1-11e9-8952-a16ae3fbff98.jpg)
@@ -74,8 +73,53 @@ _**The Selected Design is Design 1**_
 * Excavation and Storage Unit
 * Obstacle Sensing Unit
 
+
 ## **Interaction between Subsystems**
 
+1. **Power Unit**
+
+|        |  Excavation & Storage Unit |Obstacle Sensing Unit|
+|--------|--------------------|--------|
+|Material| 0 | 0  |
+|Data  | 0  |  0  |
+|Energy |  1  |   1 |
+|Spatial arrangement| 0  |   0  |
+
+**Justification**
+
+Power unit--->Excavation and Storage Unit(Energy) : Power unit supplies electrical energy to all the components in the excavation and storage unit.
+
+Power unit--->Obstacle Sensing Unit(Energy) : Power unit supplies electrical energy to the IR sensor for sensing obstacles.
+
+
+2. **Excavation and Storage Unit**
+
+|       |Power Unit |Obstacle Sensing Unit|
+|-------|-----------|--------------------|
+|Material| 0  |  0 |
+|Data |  0  |  1 |
+|Energy | 1  |  0 |
+|Spatial arrangement| 0  |  0 |
+
+**Justification**
+
+Excavation and Storage unit--->Obstacle sensing unit(Data) : Obstacle sensing unit alerts if any obstacle is present and Excavation unit moves accordingly.
+
+Excavation and Storage unit--->Power unit(Energy) : Excavation and storage unit gets electrical energy from power unit.
+
+
+3. **Obstacle Sensing Unit**
+
+|      |Power Unit | Excavation and Storage Unit|
+|------|------------|----------------------|
+|Material |  0 |  0 |
+|Data |  0  |  1  |
+|Energy |  1 |  0 |
+|Spatial arrangement|   0 |  0  |
+
+Obstacle Sensing unit--->Power unit(Energy) : Obstacles sensing unit gets electrical energy from the Power unit.
+
+Obstacle Sensing unit--->Excavation and Storage unit(Data) : Obstacle sensing unit alerts and the working of Excavation and storage unit depends on it.
 
 
 
