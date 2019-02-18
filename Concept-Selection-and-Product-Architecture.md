@@ -103,10 +103,10 @@ Power unit--->Obstacle Sensing Unit(Energy) : Power unit supplies electrical ene
 
 **Justification**
 
+
 Excavation and Storage unit--->Obstacle sensing unit(Data) : Obstacle sensing unit alerts if any obstacle is present and Excavation unit moves accordingly.
 
 Excavation and Storage unit--->Power unit(Energy) : Excavation and storage unit gets electrical energy from power unit.
-
 
 3. **Obstacle Sensing Unit**
 
