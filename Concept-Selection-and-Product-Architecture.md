@@ -73,6 +73,9 @@ _**The Selected Design is Design 1**_
 * Excavation and Storage Unit
 * Obstacle Sensing Unit
 
+# **Component Hierarchy**
+
+![component hierarchy](https://user-images.githubusercontent.com/46971672/53102269-52d7ac80-3551-11e9-9d1d-e3c74dee40e2.PNG)
 
 ## **Interaction between Subsystems**
 
