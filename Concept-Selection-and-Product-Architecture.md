@@ -53,7 +53,9 @@ _**The Selected Design is Design 1**_
 
 
 # **Selected Design**
+
 ![Usercase](https://user-images.githubusercontent.com/46968948/53160971-09d63580-35ef-11e9-8698-643725fde43d.jpg)
+
 # **Clustering of Functions into Sub-Systems**
 
 ![subsystem](https://user-images.githubusercontent.com/46971672/53160747-946a6500-35ee-11e9-8d92-6b9e923e6b7e.PNG)
@@ -70,51 +72,50 @@ _**The Selected Design is Design 1**_
 
 ## **Interaction between Subsystems**
 
-1. **Power Unit**
+1. **Movement of Bot**
 
-|        |  Excavation & Storage Unit |Obstacle Sensing Unit|
+|        | Obstacle Sensing and Arm  movement unit | Excavation and Storage Unit|
 |--------|--------------------|--------|
 |Material| 0 | 0  |
-|Data  | 0  |  0  |
-|Energy |  1  |   1 |
-|Spatial arrangement| 0  |   0  |
+|Data  | 1  |  0  |
+|Energy |  0  |  0 |
+|Spatial arrangement| 1  |   1  |
 
 **Justification**
 
-Power unit--->Excavation and Storage Unit(Energy) : Power unit supplies electrical energy to all the components in the excavation and storage unit.
+Movement of Bot--->Obstacle Sensing and Arm  movement unit(Data) : Indication if there is any obstacle and movement accordingly
+Movement of Bot--->Obstacle Sensing and Arm  movement unit(Spatial Arrangement): Both the units are Physically connected
+Movement of Bot--->Excavation and Storage Unit(Spatial Arrangement): Both the Units are interconnected
 
-Power unit--->Obstacle Sensing Unit(Energy) : Power unit supplies electrical energy to the IR sensor for sensing obstacles.
+2. **Obstacle Sensing and Arm  movement unit**
 
-
-2. **Excavation and Storage Unit**
-
-|       |Power Unit |Obstacle Sensing Unit|
+|       |Movement of Bot |Excavation and Storage Unit|
 |-------|-----------|--------------------|
-|Material| 0  |  0 |
-|Data |  0  |  1 |
-|Energy | 1  |  0 |
-|Spatial arrangement| 0  |  0 |
+|Material| 0  |  1 |
+|Data |  1  |  0 |
+|Energy | 0  |  0 |
+|Spatial arrangement| 1  |  1 |
 
 **Justification**
 
+Obstacle Sensing and Arm  movement unit--->Excavation and Storage Unit(Material): Indication if there is any obstacle and movement accordingly
+Obstacle Sensing and Arm  movement unit--->Movement of Bot(Data): Indication if there is any obstacle and movement accordingly
+Obstacle Sensing and Arm  movement unit--->Movement of Bot(Spatial Arrangement):
+Obstacle Sensing and Arm  movement unit--->Excavation and Storage Unit(Spatial Arrangement):
 
-Excavation and Storage unit--->Obstacle sensing unit(Data) : Obstacle sensing unit alerts if any obstacle is present and Excavation unit moves accordingly.
+3. **Excavation and Storage Unit**
 
-Excavation and Storage unit--->Power unit(Energy) : Excavation and storage unit gets electrical energy from power unit.
-
-3. **Obstacle Sensing Unit**
-
-|      |Power Unit | Excavation and Storage Unit|
+|      |Movement of Bot |Obstacle Sensing and Arm movement Unit|
 |------|------------|----------------------|
-|Material |  0 |  0 |
-|Data |  0  |  1  |
-|Energy |  1 |  0 |
-|Spatial arrangement|   0 |  0  |
+|Material |  0 |  1 |
+|Data |  0  |  0  |
+|Energy |  0 |  0 |
+|Spatial arrangement|   1 |  1  |
 
-Obstacle Sensing unit--->Power unit(Energy) : Obstacles sensing unit gets electrical energy from the Power unit.
+**Justification**
 
-Obstacle Sensing unit--->Excavation and Storage unit(Data) : Obstacle sensing unit alerts and the working of Excavation and storage unit depends on it.
-
-
+Excavation and Storage unit--->Obstacle Sensing and Arm  movement unit(Material):
+Excavation and Storage Unit--->Obstacle Sensing and Arm  movement unit(Spatial Arrangement):
+Excavation and Storage Unit--->Movement of Bot(Spatial Arrangement):
 
 
