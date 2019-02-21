@@ -46,7 +46,7 @@ As the process of excavation is rigorous and time consuming | Machine should be 
 1. The machine should serve the purpose of excavation.
 3. The machine should be portable.
 4. It should be user friendly.
-5. It should be able store 2 samples.
+5. It should be able to store 2 samples.
 
 # Prioritizing The Identified Design Objectives
 
