@@ -68,6 +68,7 @@ _**The Selected Design is Design 1**_
 
 # **Component Hierarchy**
 
+![component](https://user-images.githubusercontent.com/46971672/53162155-6df9f900-35f1-11e9-9a21-629074eea1be.PNG)
 
 ## **Interaction between Subsystems**
 
