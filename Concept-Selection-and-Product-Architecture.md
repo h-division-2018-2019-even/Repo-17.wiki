@@ -53,9 +53,7 @@ _**The Selected Design is Design 1**_
 
 
 # **Selected Design**
-
-![Usercase](https://user-images.githubusercontent.com/46968948/52910726-d67b6a00-32c1-11e9-8952-a16ae3fbff98.jpg)
-
+![Usercase](https://user-images.githubusercontent.com/46968948/53160971-09d63580-35ef-11e9-8698-643725fde43d.jpg)
 # **Clustering of Functions into Sub-Systems**
 
 ![subsystem](https://user-images.githubusercontent.com/46971672/53160747-946a6500-35ee-11e9-8d92-6b9e923e6b7e.PNG)
