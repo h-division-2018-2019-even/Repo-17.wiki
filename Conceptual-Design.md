@@ -64,7 +64,7 @@ Uses the controller to rotate the bucket | Accepts Signal <br> Rotates Bucket
 # CONCEPTUAL DESIGNS
 
 **Design 1**
-![Usercase](https://user-images.githubusercontent.com/46968948/52910726-d67b6a00-32c1-11e9-8952-a16ae3fbff98.jpg)
+![Usercase](https://user-images.githubusercontent.com/46968948/53160971-09d63580-35ef-11e9-8698-643725fde43d.jpg))
 
 * Motion through wheels
 * Uses Clean-up bucket
