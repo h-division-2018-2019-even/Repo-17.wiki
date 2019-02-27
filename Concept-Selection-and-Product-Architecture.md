@@ -83,9 +83,11 @@ _**The Selected Design is Design 1**_
 
 **Justification**
 
-Movement of Bot--->Obstacle Sensing and Arm  movement unit(Data) : Indication if there is any obstacle and movement accordingly
-Movement of Bot--->Obstacle Sensing and Arm  movement unit(Spatial Arrangement): Both the units are Physically connected
-Movement of Bot--->Excavation and Storage Unit(Spatial Arrangement): Both the Units are interconnected
+Movement of Bot--->Obstacle Sensing and Arm movement unit(Data) : Indication if there is any obstacle and movement accordingly.
+
+Movement of Bot--->Obstacle Sensing and Arm movement unit(Spatial Arrangement): Both the units are Physically connected.
+
+Movement of Bot--->Excavation and Storage Unit(Spatial Arrangement): Both the Units are interconnected.
 
 2. **Obstacle Sensing and Arm  movement unit**
 
@@ -98,10 +100,13 @@ Movement of Bot--->Excavation and Storage Unit(Spatial Arrangement): Both the Un
 
 **Justification**
 
-Obstacle Sensing and Arm  movement unit--->Excavation and Storage Unit(Material): Indication if there is any obstacle and movement accordingly
-Obstacle Sensing and Arm  movement unit--->Movement of Bot(Data): Indication if there is any obstacle and movement accordingly
-Obstacle Sensing and Arm  movement unit--->Movement of Bot(Spatial Arrangement):
-Obstacle Sensing and Arm  movement unit--->Excavation and Storage Unit(Spatial Arrangement):
+Obstacle Sensing and Arm movement unit--->Excavation and Storage Unit(Material): Indication if there is any obstacle and movement accordingly.
+
+Obstacle Sensing and Arm movement unit--->Movement of Bot(Data): Indication if there is any obstacle and movement accordingly.
+
+Obstacle Sensing and Arm movement unit--->Movement of Bot(Spatial Arrangement): Both the units are interconnected.
+
+Obstacle Sensing and Arm movement unit--->Excavation and Storage Unit(Spatial Arrangement): Units are physically connected.
 
 3. **Excavation and Storage Unit**
 
@@ -114,8 +119,10 @@ Obstacle Sensing and Arm  movement unit--->Excavation and Storage Unit(Spatial A
 
 **Justification**
 
-Excavation and Storage unit--->Obstacle Sensing and Arm  movement unit(Material):
-Excavation and Storage Unit--->Obstacle Sensing and Arm  movement unit(Spatial Arrangement):
-Excavation and Storage Unit--->Movement of Bot(Spatial Arrangement):
+Excavation and Storage unit--->Obstacle Sensing and Arm  movement unit(Material): Excavated load is kept in storage unit with the movement of Arm.
+
+Excavation and Storage Unit--->Obstacle Sensing and Arm  movement unit(Spatial Arrangement):  Both the units are interconnected.
+
+Excavation and Storage Unit--->Movement of Bot(Spatial Arrangement): Units are physically connected.
 
 
