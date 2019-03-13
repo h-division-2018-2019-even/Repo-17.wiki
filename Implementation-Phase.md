@@ -17,6 +17,19 @@
 ![Circuit](https://user-images.githubusercontent.com/46971672/54146295-ae60d000-4455-11e9-9fe9-1c6ffb9aedc9.PNG)
 
 ***
+# Subsystem flowchart
+
+## Subsystem 1:Movement of Bot
+
+## Subsystem 2:Obstacle sensing and Arm movement
+
+![obstacle sensing and arm movement](https://user-images.githubusercontent.com/46968948/54298639-20b0ec00-45df-11e9-88e5-f08715eb5559.png)
+
+
+## Subsystem 3:Excavation and storage unit
+
+![excavation and storage unit1](https://user-images.githubusercontent.com/46968948/54299000-eac03780-45df-11e9-9f60-a5ae5917567c.png)
+
 
 # **Bill Of Materials**
 
