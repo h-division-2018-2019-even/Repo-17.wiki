@@ -21,6 +21,8 @@
 
 ## Subsystem 1:Movement of Bot
 
+![movement of bot](https://user-images.githubusercontent.com/46968948/54300216-68854280-45e2-11e9-9f91-186c6831897b.png)
+
 ## Subsystem 2:Obstacle sensing and Arm movement
 
 ![obstacle sensing and arm movement](https://user-images.githubusercontent.com/46968948/54298639-20b0ec00-45df-11e9-88e5-f08715eb5559.png)
