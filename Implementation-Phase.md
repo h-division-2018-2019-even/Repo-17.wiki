@@ -16,4 +16,23 @@
 
 ![Circuit](https://user-images.githubusercontent.com/46971672/54146295-ae60d000-4455-11e9-9fe9-1c6ffb9aedc9.PNG)
 
+***
+
+# **Bill Of Materials**
+
+| Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
+|---|---|---|---|---|---|
+| 1 |Chassis | Steel |   |   |   |
+| 2 |Container | Acrylic Sheet   |   |   |   |
+| 3 |Wheels | Rubber  |   |   |   |
+| 4 |D.C. Motor|   |   |   |   |
+| 5 |Servo Motor |   |   |   |   |
+| 6 |Micro Controller | Arduino mega  |   |   |   |
+| 7 |IR Sensor |   |   |   |   |
+| 8 |LED |   |   |   |   |
+| 9 |Jump Wire | Copper  |   |   |   |
+|10 |Breadboard |   |   |    |   |
+|11 |Relay |   |   |    |    |    |
+|12 |Nuts and Bolts| Steel |   |   |   |  
+|13 |Battery |   |   |   |    |   |
 
