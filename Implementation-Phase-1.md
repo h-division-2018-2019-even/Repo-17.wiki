@@ -15,7 +15,8 @@
 | 1 |Chassis | Steel |  (30 x 20 x 5) cm| 1 | Cutting and Bending  |
 | 2 |Wheels | Rubber  |  Diameter = 5 cm | 4  | -  |
 | 3 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  1 | -  |
-| 4 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
+| 4 |Relay | -  | 2-Channel| 1 | - |
+| 5 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
 
 # **Subsystem 2 : Obstacle Sensing and Arm Movement Unit**
 
@@ -35,6 +36,7 @@
 | 2 |LED |  - |  - |  1 | -  |
 | 3 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
 | 4 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  1 | -  |
+| 5 |Relay | -  | 2-Channel| 1 | - |
 
 # **Subsystem 3 : Excavation and Storage Unit**
 
@@ -83,7 +85,7 @@
 | 8 |LED |  - |  - |  1 | -  |
 | 9 |Jump Wire | Copper  |  Male to Female Connectors |  10 | -|
 |10 |Breadboard | White Plastic  | 440 pts  | 1 | - |
-|11 |Relay | -  | 2-Channel| - | 2 |  - |
+|11 |Relay | -  | 2-Channel| 2 | - |
 |12 |Nuts and Bolts| Steel | - |   | -  |  
 |13 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
 
