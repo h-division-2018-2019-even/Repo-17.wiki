@@ -2,7 +2,7 @@
 
 ## Circuit Diagram
 
-![Circuit1](https://user-images.githubusercontent.com/46971672/54146830-dac91c00-4456-11e9-9cea-ffb05cefc5fe.PNG)
+![Capture1](https://user-images.githubusercontent.com/46971672/55130178-e21f4380-513f-11e9-81b6-e1f9ad062cab.PNG)
 
 ## Subsystem Flowchart
 
@@ -14,15 +14,15 @@
 |---|---|---|---|---|---|
 | 1 |Chassis | Steel |  (30 x 20 x 5) cm| 1 | Cutting and Bending  |
 | 2 |Wheels | Rubber  |  Diameter = 5 cm | 4  | -  |
-| 3 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  1 | -  |
-| 4 |Relay | -  | 2-Channel| 1 | - |
+| 3 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  2 | -  |
+| 4 |Relay | -  | 2-Channel| 2 | - |
 | 5 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
 
 # **Subsystem 2 : Obstacle Sensing and Arm Movement Unit**
 
 ## Circuit Diagram
 
-![Circuit 2](https://user-images.githubusercontent.com/46971672/54303707-9f128b80-45e9-11e9-83f8-db5187a327d1.PNG)
+![Capture2](https://user-images.githubusercontent.com/46971672/55130201-fc592180-513f-11e9-842e-ccef4715f8fb.PNG)
 
 ## Subsystem Flowchart
 
@@ -35,14 +35,14 @@
 | 1 |IR Sensor | - |   | 2 | -  |
 | 2 |LED |  - |  - |  1 | -  |
 | 3 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
-| 4 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  1 | -  |
-| 5 |Relay | -  | 2-Channel| 1 | - |
+| 4 |Stepper Motor|  - | Small Reduction 5V |  1 | -  |
+| 5 |Stepper Motor Driver | -  | - | 1 | - |
 
 # **Subsystem 3 : Excavation and Storage Unit**
 
 ## Circuit Diagram
 
-![Circuit3](https://user-images.githubusercontent.com/46971672/54147275-d0f3e880-4457-11e9-898f-68c1dd80a492.PNG)
+![Capture3](https://user-images.githubusercontent.com/46971672/55130228-13980f00-5140-11e9-8953-1bdaddbe00be.PNG)
 
 ## Subsystem Flowchart
 
@@ -69,15 +69,15 @@
 
 # **Circuit Diagram**
 
-![Circuit](https://user-images.githubusercontent.com/46971672/54303970-2e1fa380-45ea-11e9-85bc-d975abb25add.PNG)
+![Capture](https://user-images.githubusercontent.com/46971672/55130259-31fe0a80-5140-11e9-8916-79240cde51f0.PNG)
 
 # **BILL OF MATERIALS**
 
 | Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
 |---|---|---|---|---|---|
-| 1 |Chassis | Steel |  (30 x 20 x 5) cm| 1 | Cutting and Bending  |
-| 2 |Container | Acrylic Sheet | (30 x 20 x 15) cm with partition | 1  | Cutting and Bending  |
-| 3 |Wheels | Rubber  |  Diameter = 5 cm | 4  | -  |
+| 1 |Chassis | Steel |  (25 x 15 x 5) cm| 1 | Cutting and Bending  |
+| 2 |Container | Acrylic Sheet | (25 x 15 x 7) cm with partition | 1  | Cutting and Bending  |
+| 3 |Wheels | Rubber  |  Diameter = 4 cm | 4  | -  |
 | 4 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  2 | -  |
 | 5 |Servo Motor | -  | - |  1 |  - |
 | 6 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
@@ -86,8 +86,10 @@
 | 9 |Jump Wire | Copper  |  Male to Female Connectors |  10 | -|
 |10 |Breadboard | White Plastic  | 440 pts  | 1 | - |
 |11 |Relay | -  | 2-Channel| 2 | - |
-|12 |Nuts and Bolts| Steel | - |   | -  |  
-|13 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
+|12 |Stepper Motor| - | Small Reduction 5V | 1 | - |
+|13 |Stepper Motor Driver | - | - | 1 | - | 
+|14 |Nuts and Bolts| Steel | - |   | -  |  
+|15 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
 
 
 
