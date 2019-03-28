@@ -22,7 +22,7 @@
 
 ## Circuit Diagram
 
-![Capture2](https://user-images.githubusercontent.com/46971672/55130201-fc592180-513f-11e9-842e-ccef4715f8fb.PNG)
+![Capture2](https://user-images.githubusercontent.com/46971672/55134407-b2c40300-514e-11e9-84ee-7602fa1bb6dc.PNG)
 
 ## Subsystem Flowchart
 
@@ -33,7 +33,7 @@
 | Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
 |---|---|---|---|---|---|
 | 1 |IR Sensor | - |   | 2 | -  |
-| 2 |LED |  - |  - |  1 | -  |
+| 2 |LED |  - |  - |  2 | -  |
 | 3 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
 | 4 |Stepper Motor|  - | Small Reduction 5V |  1 | -  |
 | 5 |Stepper Motor Driver | -  | - | 1 | - |
@@ -69,7 +69,7 @@
 
 # **Circuit Diagram**
 
-![Capture](https://user-images.githubusercontent.com/46971672/55130259-31fe0a80-5140-11e9-8916-79240cde51f0.PNG)
+![Capture](https://user-images.githubusercontent.com/46971672/55134620-4a295600-514f-11e9-8442-6ca640b71d65.PNG)
 
 # **BILL OF MATERIALS**
 
@@ -82,7 +82,7 @@
 | 5 |Servo Motor | -  | - |  1 |  - |
 | 6 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
 | 7 |IR Sensor | - |   | 2 | -  |
-| 8 |LED |  - |  - |  1 | -  |
+| 8 |LED |  - |  - |  2 | -  |
 | 9 |Jump Wire | Copper  |  Male to Female Connectors |  10 | -|
 |10 |Breadboard | White Plastic  | 440 pts  | 1 | - |
 |11 |Relay | -  | 2-Channel| 2 | - |
