@@ -14,11 +14,12 @@ The movement of the Bot will be controlled by the user
   * Bot will Move Backward when user presses Backward key(Command received via BT module) 
   * Bot will Move Left when user presses Left key(Command received via BT module) 
   * Bot will Move Right when user presses Right key(Command received via BT module)  
+  * Bot will Stop moving when user presses stop key(Command received via BT module)  
 
 
 ## **Program**
 
-![code11](https://user-images.githubusercontent.com/46971672/56474043-78216200-6491-11e9-8ef3-28ecbf8d9dd0.PNG)
+![code1 1](https://user-images.githubusercontent.com/46971672/56474069-16adc300-6492-11e9-93c4-441902389467.PNG)
 
 ![code12](https://user-images.githubusercontent.com/46971672/56474047-88394180-6491-11e9-989a-9cf36fee22d7.PNG)
 
