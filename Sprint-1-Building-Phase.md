@@ -4,7 +4,7 @@
 
 ## **Fabrication Plan**
 
-This Subsystem is fabricated on a metal chassis, which is a thin metal sheet of 25 x 17 x 2 cm. Metal is selected as it will bear the weight of other subsystems too, this system has four wheels and two 60 rpm DC motors are used to drive them,the movement of the bot is controlled using a bluetooth module which takes signal from the user.This system is powered by a 12V DC power Source.
+This Subsystem is fabricated on a metal chassis, which is a thin metal sheet 25 x 17 x 2 cm in dimension. Metal is selected as it will bear the weight of other subsystems too, this Sub-system has four wheels and two 60 rpm DC motors are used to drive them,the movement of the bot is controlled using a bluetooth module which takes signal from the user.This system is powered by a 12V DC power Source.
 
 ## **Interaction Aspect Details**
 
