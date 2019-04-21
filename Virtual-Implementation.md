@@ -1,3 +1,8 @@
+# **3D Model**
+
+![Assembly](https://user-images.githubusercontent.com/46971672/56473743-06471980-648d-11e9-9431-e4b4794208cd.jpeg)
+
+
 # **Subsystem 1 : Movement of Bot**
 
 ## Circuit Diagram
@@ -8,13 +13,12 @@
 
 ![work1](https://user-images.githubusercontent.com/46971672/56472257-bca10380-6479-11e9-95d5-79916561ae53.png)
 
-
 ## Bill of Materials 
 
 | Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
 |---|---|---|---|---|---|
-| 1 |Chassis | Steel |  (30 x 20 x 5) cm| 1 | Cutting and Bending  |
-| 2 |Wheels | Rubber  |  Diameter = 5 cm | 4  | -  |
+| 1 |Chassis | Steel |  (25 x 17 x 1) cm| 1 | Cutting and Bending  |
+| 2 |Wheels | Rubber  |  Diameter = 4 cm | 4  | -  |
 | 3 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  2 | -  |
 | 4 |Relay | -  | 2-Channel| 2 | - |
 | 5 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
@@ -33,11 +37,10 @@
 
 | Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
 |---|---|---|---|---|---|
-| 1 |IR Sensor | - |   | 2 | -  |
+| 1 |Ultrasonic Sensor | - |   | 2 | -  |
 | 2 |LED |  - |  - |  2 | -  |
 | 3 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
-| 4 |Stepper Motor|  - | Small Reduction 5V |  1 | -  |
-| 5 |Stepper Motor Driver | -  | - | 1 | - |
+| 4 |D.C. Motor|  - | 12V 10 RPM |  1 | -  |
 
 # **Subsystem 3 : Excavation and Storage Unit**
 
@@ -53,47 +56,9 @@
 
 | Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
 |---|---|---|---|---|---|
-| 1 |Servo Motor | -  | - |  1 |  - |
-| 2 |Container | Acrylic Sheet | (30 x 20 x 15) cm with partition | 1  | Cutting and Bending  |
+| 1 |Servo Motor | -  | Toy Servo |  1 |  - |
+| 2 |Container | Acrylic Sheet | (25 x 17 x 2) cm with partition | 1  | Cutting and Bending  |
 | 3 |Nuts and Bolts| Steel | - |   | -  | 
 | 4 |Breadboard | White Plastic  | 440 pts  | 1 | - |
-
-
-***
-
-***
-
-
-# **FLOWCHART**
-
-![work3](https://user-images.githubusercontent.com/46971672/56472146-8747e600-6478-11e9-98a0-37bf6a0ea3af.jpeg)
-
-# **Circuit Diagram**
-
-![now3](https://user-images.githubusercontent.com/46971672/56472110-320bd480-6478-11e9-9df1-95ed6ebcf9e9.PNG)
-
-# **BILL OF MATERIALS**
-
-| Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
-|---|---|---|---|---|---|
-| 1 |Chassis | Steel |  (25 x 15 x 5) cm| 1 | Cutting and Bending  |
-| 2 |Container | Acrylic Sheet | (25 x 15 x 7) cm with partition | 1  | Cutting and Bending  |
-| 3 |Wheels | Rubber  |  Diameter = 4 cm | 4  | -  |
-| 4 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  2 | -  |
-| 5 |Servo Motor | -  | - |  1 |  - |
-| 6 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
-| 7 |IR Sensor | - |   | 2 | -  |
-| 8 |LED |  - |  - |  2 | -  |
-| 9 |Jump Wire | Copper  |  Male to Female Connectors |  10 | -|
-|10 |Breadboard | White Plastic  | 440 pts  | 1 | - |
-|11 |Relay | -  | 2-Channel| 2 | - |
-|12 |Stepper Motor| - | Small Reduction 5V | 1 | - |
-|13 |Stepper Motor Driver | - | - | 1 | - | 
-|14 |Nuts and Bolts| Steel | - |   | -  |  
-|15 |Battery |  - | High Voltage Secondary Battery |  1  |  - |
-
-
-
-
 
 
