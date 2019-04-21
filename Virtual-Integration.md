@@ -15,12 +15,12 @@
 | Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
 |---|---|---|---|---|---|
 | 1 |Chassis | Steel |  (25 x 17 x 1) cm| 1 | Cutting and Bending  |
-| 2 |Container | Foam Sheet | (25 x 12 x 6) cm with partition | 1  | Cutting and Bending  |
+| 2 |Container | Foam Sheet | (25 x 12 x 2) cm with partition | 1  | Cutting and Bending  |
 | 3 |Wheels | Rubber  |  Diameter = 4 cm | 4  | -  |
 | 4 |D.C. Motor|  - | High Torque, 12 V 60 rpm |  3 | -  |
 | 5 |Servo Motor | -  | - |  1 |  - |
 | 6 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
-| 7 |Ultrasonic Sensor | - |   | 2 | -  |
+| 7 |Ultrasonic Sensor | - |   | 1 | -  |
 | 8 |LED |  - |  - |  2 | -  |
 | 9 |Jump Wire | Copper  |  Male to Female Connectors |  10 | -|
 |10 |Breadboard | White Plastic  | 440 pts  | 1 | - |
