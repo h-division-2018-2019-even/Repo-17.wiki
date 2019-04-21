@@ -6,7 +6,8 @@
 
 ## Subsystem Flowchart
 
-![movement of bot](https://user-images.githubusercontent.com/46968948/54300216-68854280-45e2-11e9-9f91-186c6831897b.png)
+![work1](https://user-images.githubusercontent.com/46971672/56472257-bca10380-6479-11e9-95d5-79916561ae53.png)
+
 
 ## Bill of Materials 
 
@@ -22,11 +23,11 @@
 
 ## Circuit Diagram
 
-![Capture2](https://user-images.githubusercontent.com/46971672/55134407-b2c40300-514e-11e9-84ee-7602fa1bb6dc.PNG)
+![now2](https://user-images.githubusercontent.com/46971672/56472103-1c96aa80-6478-11e9-9da5-55362dbd7f1c.PNG)
 
 ## Subsystem Flowchart
 
-![obstacle sensing and arm movement](https://user-images.githubusercontent.com/46968948/54298639-20b0ec00-45df-11e9-88e5-f08715eb5559.png)
+![work](https://user-images.githubusercontent.com/46971672/56472212-4b615080-6479-11e9-8fc2-1d3e4acbe15c.png)
 
 ## Bill of Materials 
 
@@ -65,11 +66,11 @@
 
 # **FLOWCHART**
 
-![](https://user-images.githubusercontent.com/46971672/54493318-8d382d80-48f4-11e9-8850-dd5266655b6b.jpeg)
+![work3](https://user-images.githubusercontent.com/46971672/56472146-8747e600-6478-11e9-98a0-37bf6a0ea3af.jpeg)
 
 # **Circuit Diagram**
 
-![Capture](https://user-images.githubusercontent.com/46971672/55134620-4a295600-514f-11e9-8442-6ca640b71d65.PNG)
+![now3](https://user-images.githubusercontent.com/46971672/56472110-320bd480-6478-11e9-9df1-95ed6ebcf9e9.PNG)
 
 # **BILL OF MATERIALS**
 
