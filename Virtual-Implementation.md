@@ -11,7 +11,7 @@
 
 ## Subsystem Flowchart
 
-![work1](https://user-images.githubusercontent.com/46971672/56472257-bca10380-6479-11e9-95d5-79916561ae53.png)
+![editsub1](https://user-images.githubusercontent.com/46971672/56681514-15290880-66e7-11e9-86e8-d02e2a485f70.png)
 
 ## Bill of Materials 
 
@@ -27,7 +27,7 @@
 
 ## Circuit Diagram
 
-![now2](https://user-images.githubusercontent.com/46971672/56472103-1c96aa80-6478-11e9-9da5-55362dbd7f1c.PNG)
+![editsub2](https://user-images.githubusercontent.com/46971672/56681757-bdd76800-66e7-11e9-97a4-2bd6dbd90113.PNG)
 
 ## Subsystem Flowchart
 
@@ -37,8 +37,8 @@
 
 | Sl.No | Part Name | Material Used  | Description | Quantity Required  | Fabrication (if needed)|
 |---|---|---|---|---|---|
-| 1 |Ultrasonic Sensor | - |   | 2 | -  |
-| 2 |LED |  - |  - |  2 | -  |
+| 1 |Ultrasonic Sensor | - |   | 1 | -  |
+| 2 |LED |  - |  - |  1 | -  |
 | 3 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
 | 4 |D.C. Motor|  - | 12V 10 RPM |  1 | -  |
 
