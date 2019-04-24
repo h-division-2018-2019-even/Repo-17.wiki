@@ -10,12 +10,15 @@ This Subsystem is fabricated on a metal chassis, which is a thin metal sheet 25 
 
 The movement of the Bot will be controlled by the user
 
-  * Bot will Move forward when user presses forward key(Command received via BT module) 
-  * Bot will Move Backward when user presses Backward key(Command received via BT module) 
-  * Bot will Move Left when user presses Left key(Command received via BT module) 
-  * Bot will Move Right when user presses Right key(Command received via BT module)  
-  * Bot will Stop moving when user presses stop key(Command received via BT module)  
+  * Bot will Move forward when user presses  '^'  key(Command received via BT module) 
+  * Bot will Move Backward when user presses  'v'  key(Command received via BT module) 
+  * Bot will Move Left when user presses  '<'  key(Command received via BT module) 
+  * Bot will Move Right when user presses '>'  key(Command received via BT module)  
+  * Bot will Stop moving when user presses "stop" key(Command received via BT module)  
 
+**App Interface**
+
+![Screenshot_2019-04-25-00-06-17-1](https://user-images.githubusercontent.com/46971672/56684937-5e308b00-66ee-11e9-9efc-a314fbcf5652.png)
 
 ## **Program**
 
