@@ -2,7 +2,6 @@
 
 ![Assembly](https://user-images.githubusercontent.com/46971672/56473743-06471980-648d-11e9-9431-e4b4794208cd.jpeg)
 
-
 # **Subsystem 1 : Movement of Bot**
 
 ## Circuit Diagram
@@ -31,7 +30,7 @@
 
 ## Subsystem Flowchart
 
-![editvirtual](https://user-images.githubusercontent.com/46971672/56681011-04c45e00-66e6-11e9-8e90-6081b0339dbf.png)
+![editsub2](https://user-images.githubusercontent.com/46971672/56682900-29223980-66ea-11e9-908d-e8a0d9169bb0.png)
 
 ## Bill of Materials 
 
