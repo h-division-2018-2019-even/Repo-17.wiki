@@ -4,11 +4,11 @@
 
 # **FLOWCHART**
 
-![work3](https://user-images.githubusercontent.com/46971672/56472146-8747e600-6478-11e9-98a0-37bf6a0ea3af.jpeg)
+![editvirtual1](https://user-images.githubusercontent.com/46971672/56682188-af3d8080-66e8-11e9-98cd-d7d898f6fcad.jpeg)
 
 # **Circuit Diagram**
 
-![now3](https://user-images.githubusercontent.com/46971672/56472110-320bd480-6478-11e9-9df1-95ed6ebcf9e9.PNG)
+![editvirtual2](https://user-images.githubusercontent.com/46971672/56682225-bebcc980-66e8-11e9-83a1-7b69a6ff823d.PNG)
 
 # **BILL OF MATERIALS**
 
@@ -21,7 +21,7 @@
 | 5 |Servo Motor | -  | - |  1 |  - |
 | 6 |Micro Controller | Arduino mega | AT2560  |  1 | -  |
 | 7 |Ultrasonic Sensor | - |   | 1 | -  |
-| 8 |LED |  - |  - |  2 | -  |
+| 8 |LED |  - |  - |  1 | -  |
 | 9 |Jump Wire | Copper  |  Male to Female Connectors |  10 | -|
 |10 |Breadboard | White Plastic  | 440 pts  | 1 | - |
 |11 |Relay | -  | 2-Channel| 3 | - |
