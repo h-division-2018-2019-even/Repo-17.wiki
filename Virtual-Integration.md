@@ -1,6 +1,8 @@
 # **Assembly Of Entire System**
 
-![20190421_231407](https://user-images.githubusercontent.com/46971672/56473642-bd429580-648b-11e9-8081-4649beb3eef1.jpg)
+![20190424_233230](https://user-images.githubusercontent.com/46971672/56682632-98e3f480-66e9-11e9-9495-b8b945553018.jpg)
+
+![20190424_233242](https://user-images.githubusercontent.com/46971672/56682684-b7e28680-66e9-11e9-8a3c-2fa657ceafa1.jpg)
 
 # **FLOWCHART**
 
