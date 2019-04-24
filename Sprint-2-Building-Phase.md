@@ -15,6 +15,10 @@ If Ultrasonic Sensor Senses Obstacle
   *  Red LEd lights up 
   *  User Stops the Bot  
 
+**App Interface**
+
+![Screenshot_2019-04-25-00-06-17-1](https://user-images.githubusercontent.com/46971672/56684937-5e308b00-66ee-11e9-9efc-a314fbcf5652.png)
+
 ## **Program**
 
 ![code21](https://user-images.githubusercontent.com/46971672/56679485-cb3e2380-66e2-11e9-9dc1-dcf8dc1ffd1e.PNG)
