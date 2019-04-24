@@ -31,7 +31,7 @@
 
 ## Subsystem Flowchart
 
-![work](https://user-images.githubusercontent.com/46971672/56472212-4b615080-6479-11e9-8fc2-1d3e4acbe15c.png)
+![editvirtual](https://user-images.githubusercontent.com/46971672/56681011-04c45e00-66e6-11e9-8e90-6081b0339dbf.png)
 
 ## Bill of Materials 
 
