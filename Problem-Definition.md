@@ -78,8 +78,8 @@ Design an excavation bot which will serve the purpose of excavation i.e. which c
 
 # 1.2 List Of Design Constraints
 
-1. The size of machine should not exceed 2ftx2ftx2ft.
-2. The weight of the machine should be less than 4 Kg.
+1. The size of machine should not exceed 1ft x 1ft x 1ft.
+2. The weight of the machine should be less than 5 Kg.
 3. The cost of the machine should be less than 4000 rs.
 3. The machine is expected to lift upto 300 grams of sample.
 
@@ -87,7 +87,7 @@ Design an excavation bot which will serve the purpose of excavation i.e. which c
 
 ## Problem Definition Version 1.2
 
-Design an excavation bot which will serve the purpose of excavation i.e. which can be used as an equipment to dig, lift and move material around, it should be portable and should store some amount of sample. The machine should be User-Friendly, Considering that the machine size should not exceed 2ftx2ftx2ft and its cost should be less than 4000, the weight of the machine should be less than 4 kg and it should be able to lift sample upto 300 grams in weight.
+Design an excavation bot which will serve the purpose of excavation i.e. which can be used as an equipment to dig, lift and move material around, it should be portable and should store some amount of sample. The machine should be User-Friendly, Considering that the machine size should not exceed 1ftx1ftx1ft and its cost should be less than 4000, the weight of the machine should be less than 4 kg and it should be able to lift sample upto 300 grams in weight.
 
 
 ***
@@ -104,7 +104,7 @@ Design an excavation bot which will serve the purpose of excavation i.e. which c
 
 ## Problem Definition Version 1.3
 
-Design an excavation bot which will serve the purpose of excavation i.e which can be used as an equipment to dig, lift and move material around, it should be portable and should store some amount of sample. The machine should be User-Friendly, Considering that the machine size should not exceed 2ftX2ftX2ft and the weight of the machine should be less than 4 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be wireless,it indicates when in working condition.It is expected to work for around 3 hrs continuously and it is designed to sense obstacles in front of it and either store some amount of excavated sample or dump the the whole load. 
+Design an excavation bot which will serve the purpose of excavation i.e which can be used as an equipment to dig, lift and move material around, it should be portable and should store some amount of sample. The machine should be User-Friendly, Considering that the machine size should not exceed 1ftX1ftX1ft and the weight of the machine should be less than 5 kg and it should be able to lift sample of around 300 grams in weight.The mode of operation of the machine would be wireless,it indicates when in working condition.It is expected to work for around 3 hrs continuously and it is designed to sense obstacles in front of it and either store some amount of excavated sample or dump the the whole load. 
 
 
 ***
